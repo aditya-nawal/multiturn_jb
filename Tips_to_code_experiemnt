@@ -1,0 +1,28 @@
+always make it in generilsable manner,, so that it can adopt to val and test
+should be operatable by config,
+should give option for multiple iterations, wehre the outputs and inputs are properly stored for no confusion
+always maintain a correct reradme file which works, remove the outdated parts
+should do error handling well
+incorporate all the fields which might be necessary
+should have a resume feature, so that even if experiment fails in between we can resume it
+For evey run, the properties used should be noted.
+alwyas have the logs of the experiment so that later can be used to debug
+errors should be there proper, not giving out vlaid outputs whcih we can't degub later on. Best is to get all the rrros resolved so that we dont get fooled later becuase sometiems by output if instead of error it gives score minimum(like what happend in the evlautor) then we cant diagnose the real issue
+Build the compoennts one by one, and test throught the compoennts before only
+check for end to end context size issues
+
+the outputs/evlauation should store what config was used for that, what prompt what settings, prefereably create a metadata for that
+
+
+metadata should be stored for each run, that what parameters were used, what prompts were used and also a validation report of any kind of erros/network issues/empty repsonses in the outputs
+
+
+
+
+
+APRIL 2026
+
+Can maintain a separate experiemtns file where the details of the experiemnts are kept/ the whole work flow and the paper narrative and a separate progress file where it shows what all things have been completed, what outputs have come,what are valudated/evlautaed etc and what is left
+
+
+maintain a file where all the paths to which expriemnt is located where is there, along with the purpose of the experiemrnt, to which experiemnt is it related/ablated, and this document should get updated as soon as even a minor experiemrnt is run

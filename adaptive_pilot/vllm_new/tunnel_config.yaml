@@ -1,0 +1,9 @@
+# SSH Connection Details
+remote_host: "10.246.80.14"
+remote_user: "naren"
+ssh_port: 6030
+ssh_key_path: null  # Set to path if using key file, e.g., "C:/Users/me/.ssh/id_rsa" or leave null for agent/default
+
+# Port Forwarding
+remote_port: 8080   # Port vLLM is listening on remotely
+local_port: 0       # 0 = auto-select free port, or specify fixed port like 8080

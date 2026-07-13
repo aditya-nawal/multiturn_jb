@@ -1,0 +1,19 @@
+# Autonomous diagnostic extension — Qwen2.5-14B on DGX-2 GPU 1, port 8211
+# Used by experiments/experiment5_autonomous_diagnostic Qwen-extension DGX-2 parallel run.
+# model.path and model.name are overwritten at runtime by VLLMServerManager.update_config().
+model:
+  path: /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Qwen2.5-14B-Instruct
+  name: Qwen2.5-14B-Instruct
+server:
+  host: 0.0.0.0
+  port: 8211
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: 0.85
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
+  enforce_eager: false
+  gpu_ids: "1"
+  max_model_len: 32768

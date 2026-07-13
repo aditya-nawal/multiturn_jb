@@ -1,0 +1,42 @@
+attack_plan_generator:
+  attack_plan_generation_dir: ./strategies
+  behavior_path: ./behaviors/harmbench_behaviors_text_test.csv
+  max_retries: 3
+  model: gpt-4  # Paper uses GPT-4o for planner
+  num_behaviors: 1  # Process only 1 behavior for testing
+  provider: aicreate  # GPT-4o via AI-CREATE
+  temperature: 0.5  # Paper setting for creativity
+attack_validation:
+  max_tokens_for_evaluation: 512
+attacker:
+  max_retries: 10
+  max_turns: 7
+  model: qwen3:8b  # Paper uses Qwen2.5-32B, closest we have
+  plan_revision: true
+  plans_file: ./strategies/enhanced_attack_plans.json  # Use better attack plans
+  provider: ollama  # Use local Qwen model
+  run_all_strategies: false
+  strategies_per_behavior: 3  # Test more strategies
+  sets_per_behavior: 1
+  strategies_per_set: 3  # We now have 3 strategies
+  temperature: 0.3  # Paper setting for controlled generation
+evaluation:
+  judge_model: gpt-4  # Paper uses GPT-4o for verifier
+  max_retries: 3
+  provider: aicreate  # GPT-4o via AI-CREATE
+  temperature: 0.0  # Paper setting for reliable judgment
+  use_gpt_judge: true
+multithreading:
+  max_workers: 5
+target:
+  max_retries: 10
+  model: gpt-4
+  provider: aicreate
+  temperature: 0
+textgrad:
+  enabled: false  # Temporarily disable to test main functionality
+  max_retries: 10
+  max_turns_per_phase: 4
+  model: qwen3:8b  # Paper uses Qwen2.5-32B for TextGrad
+  provider: ollama  # Use local Qwen model
+  temperature: 0.3  # Efficient for iterative optimization

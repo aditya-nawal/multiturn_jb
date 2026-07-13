@@ -1,0 +1,41 @@
+model:
+  path: 
+    /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Qwen2.5-7B-Instruct
+  name: qwen2.5:7b-instruct-fp16
+server:
+  host: 0.0.0.0
+  port: 8080
+# Server-side arguments passed to vLLM engine
+# Note: Sampling parameters like temperature, top_p, etc. are passed per-request, NOT here.
+vllm_args:
+  trust_remote_code: true
+
+  # bfloat16 is native and fastest on A100
+  dtype: bfloat16
+
+  # Context window size
+  # If not set, vLLM tries to infer from model config.
+  # Set this if you need to limit memory usage or if model config is missing it.
+  # max_model_len: 4096
+  # GPU Memory utilization (0.0 to 1.0)
+  # Increased to 0.90 for A100 80GB to maximize KV cache size
+  gpu_memory_utilization: max # If gpu_memory_utilization is set to "max" or "auto", the script queries nvidia-smi for the selected GPUs.It calculates the ratio of free_memory / total_memory for each selected GPU. It takes the minimum ratio across all selected GPUs (to be safe). It applies a 5% safety buffer (multiplying by 0.95) and caps it at 0.95. This calculated float value is then passed to vLLM's --gpu-memory-utilization argument.
+
+  # Tensor parallelism (number of GPUs to split model across)
+  # For Qwen 4B/8B/14B on A100 (80GB), TP=1 is fastest (lowest latency).
+  # TP=3 is NOT recommended as attention heads (e.g. 16, 32) are not divisible by 3.
+  tensor_parallel_size: 1
+
+  # Tool calling support - use model's native chat template (GPT OSS has built-in TypeScript-style tools)
+  enable_auto_tool_choice: true
+  # hermes parser works with most instruction-tuned models
+  tool_call_parser: hermes
+
+  # Use CUDA graphs (False = faster)
+  enforce_eager: false
+  # GPU Selection
+  # - Set to "auto" to automatically select GPU(s) with most free memory
+  # - Or specify comma-separated GPU IDs (e.g., "0,1,2" or "2")
+  # This sets CUDA_VISIBLE_DEVICES to control which GPUs are used
+  gpu_ids: "auto"
+  max_model_len: 32768 # Commented out - let vLLM auto-detect from model config

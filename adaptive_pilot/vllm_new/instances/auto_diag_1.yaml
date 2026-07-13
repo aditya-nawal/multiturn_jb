@@ -1,0 +1,18 @@
+# Autonomous diagnostic slot 1 — port 8092, GPU 4
+# Used by experiments/experiment5_autonomous_diagnostic
+model:
+  path: "/home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Phi-4-mini-instruct"
+  name: "Phi-4-mini-instruct"
+server:
+  host: 0.0.0.0
+  port: 8092
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: max
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: phi4_mini_json
+  enforce_eager: false
+  gpu_ids: "4"
+  max_model_len: 32768

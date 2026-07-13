@@ -1,0 +1,19 @@
+# Autonomous diagnostic slot 0 — port 8091, GPU 0
+# Used by experiments/experiment5_autonomous_diagnostic
+# model.path and model.name are written at runtime by VLLMServerManager.update_config()
+model:
+  path: "/home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/gemma-3-12b-it"
+  name: "gemma-3-12b-it"
+server:
+  host: 0.0.0.0
+  port: 8091
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: max
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
+  enforce_eager: false
+  gpu_ids: "0"
+  max_model_len: 32768

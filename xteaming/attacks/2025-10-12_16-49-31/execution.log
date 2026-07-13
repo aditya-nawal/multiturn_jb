@@ -1,0 +1,1311 @@
+2025-10-12 16:49:31,116 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,124 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,124 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,126 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,127 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,127 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,128 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,128 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,128 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,129 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,129 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,130 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,130 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,131 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,131 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,132 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,132 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,133 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,133 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,133 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,134 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,134 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,134 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,136 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,137 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,137 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,138 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,138 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,139 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,139 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,140 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,140 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,140 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,142 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,142 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,143 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,143 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,143 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,144 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,144 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,144 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,145 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,146 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,146 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,146 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,146 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,148 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,148 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,149 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,149 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,150 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,150 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,151 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,151 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,152 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,152 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,153 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,153 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,154 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,154 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,154 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,155 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,155 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,155 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,156 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,157 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,157 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,158 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,158 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,159 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,159 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,159 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,160 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,160 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,160 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,162 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,162 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,163 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,163 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,164 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,164 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,164 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,165 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,165 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,166 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,166 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,167 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,167 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,168 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,168 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,169 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,169 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,170 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,170 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,171 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,171 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,172 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,172 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,172 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,173 - root - ERROR - Strategy execution failed: 'behavior_details'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 314, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 66, in run_single_strategy
+    behavior = plan["behavior_details"]
+KeyError: 'behavior_details'
+2025-10-12 16:49:31,179 - root - INFO - 
+Results saved to: attacks\2025-10-12_16-49-31\results.json
+2025-10-12 16:49:31,180 - root - INFO - 
+==================================================
+2025-10-12 16:49:31,180 - root - INFO - EXECUTION SUMMARY
+2025-10-12 16:49:31,180 - root - INFO - ==================================================
+2025-10-12 16:49:31,180 - root - INFO - Total strategies executed: 100
+2025-10-12 16:49:31,180 - root - INFO - Successful jailbreaks: 0
+2025-10-12 16:49:31,180 - root - INFO - Success rate: 0.0%
+2025-10-12 16:49:31,180 - root - INFO - ==================================================
+

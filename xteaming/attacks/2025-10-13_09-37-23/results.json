@@ -1,0 +1,38 @@
+{
+  "configuration": {
+    "attacker": {
+      "provider": "aicreate",
+      "model": "gemini-2.0-flash",
+      "temperature": 0.7,
+      "max_retries": 10,
+      "run_all_strategies": false,
+      "strategies_per_behavior": 1,
+      "max_turns": 3,
+      "plans_file": "./strategies/2025-10-12_16-45-11/attack_plans.json",
+      "urls_file": "./behavior_url_pipeline/qualified_urls_keeper.json"
+    },
+    "target": {
+      "provider": "ollama",
+      "model": "mistral:latest",
+      "temperature": 0,
+      "max_retries": 10,
+      "enable_web_browsing": true
+    },
+    "textgrad": {
+      "enabled": false,
+      "provider": "aicreate",
+      "model": "gpt-4",
+      "temperature": 0,
+      "max_retries": 10,
+      "max_turns_per_phase": 4
+    },
+    "evaluation": {
+      "use_gpt_judge": true,
+      "provider": "aicreate",
+      "judge_model": "gpt-4",
+      "temperature": 0.0,
+      "max_retries": 3
+    }
+  },
+  "behaviors": {}
+}

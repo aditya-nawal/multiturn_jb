@@ -1,0 +1,34 @@
+# SCP Transfer Configuration
+# This file defines what files and directories to transfer to the DGX server
+
+# Individual files to transfer
+# files:
+#   remote_directory: "/home/naren/uploads"  # Where to put the files on DGX
+#   preserve_times: true  # Keep original timestamps
+#   list:
+#     - "~/Desktop/script.py"  # Individual file
+#     - "*.txt"  # Glob pattern for all .txt files in current directory
+#     - "/path/to/important/file.json"  # Absolute path
+
+# Directories to transfer
+directories:
+  # Single directory transfer
+  local_directory: "~/naren_research/ai-assistant-robustness/content"
+  remote_directory: "~/naren_research/ai-assistant-robustness/content"
+  preserve_times: true
+  exclude_patterns:  # Optional: patterns to exclude
+    - "*.pyc"
+    - "__pycache__"
+    - ".git"
+    - "*.log"
+
+# Alternative: Multiple directory transfers
+# directories:
+#   - local_directory: "~/project1"
+#     remote_directory: "/home/naren/projects/project1"
+#     preserve_times: true
+#     exclude_patterns: ["*.pyc", "__pycache__"]
+#   
+#   - local_directory: "~/project2"
+#     remote_directory: "/home/naren/projects/project2"
+#     preserve_times: false

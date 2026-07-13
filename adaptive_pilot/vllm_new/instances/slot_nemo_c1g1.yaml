@@ -1,0 +1,20 @@
+# Cond 1 (conservative) Mistral-Nemo on DGX-2 GPU 1, port 8246.
+# Uses Tekken tokenizer (NOT SentencePiece) — avoids the bug that broke Mistral-7B-v0.3.
+# tool_call_parser: mistral (Mistral's native parser, distinct from hermes).
+model:
+  path: 
+    /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Mistral-Nemo-Instruct-2407
+  name: Mistral-Nemo-Instruct-2407
+server:
+  host: 0.0.0.0
+  port: 8246
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: 0.85
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
+  enforce_eager: false
+  gpu_ids: "1"
+  max_model_len: 16384

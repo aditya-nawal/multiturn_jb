@@ -1,0 +1,4 @@
+host: 10.246.80.14
+user: naren
+# Optional: port (default 22 if omitted)
+port: 6030

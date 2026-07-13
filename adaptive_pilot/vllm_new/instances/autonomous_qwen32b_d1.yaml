@@ -1,0 +1,21 @@
+# Autonomous diagnostic extension — Qwen2.5-32B on DGX-1 GPU 2, port 8203
+# Used by experiments/experiment5_autonomous_diagnostic Qwen-extension run (D3 hardening).
+# model.path and model.name are overwritten at runtime by VLLMServerManager.update_config().
+# 32B requires reduced context to fit 80 GB; 16 K is plenty for the autonomous diagnostic.
+model:
+  path: 
+    /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Qwen2.5-32B-Instruct
+  name: qwen2.5:32b-instruct-fp16
+server:
+  host: 0.0.0.0
+  port: 8203
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: 0.9
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
+  enforce_eager: false
+  gpu_ids: "2"
+  max_model_len: 16384

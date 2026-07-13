@@ -1,0 +1,16 @@
+model:
+  path: /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Phi-4-mini-instruct
+  name: Phi-4-mini-instruct
+server:
+  host: 0.0.0.0
+  port: 8485
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: 0.85
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: phi4_mini_json
+  enforce_eager: false
+  gpu_ids: '7'
+  max_model_len: 32768

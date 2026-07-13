@@ -1,0 +1,13 @@
+# SSH connection details for DGX server
+# Values are read from environment variables if not set here
+host: "10.246.80.2"
+user: "naren"
+port: 6030
+
+# Conda environment to use on DGX for running vLLM
+conda_environment: unsloth-env
+
+# Remote environment variables
+# Set DGX_INSTALL_DEPS=1 to automatically install/upgrade requirements.txt on DGX
+remote_env:
+  DGX_INSTALL_DEPS: "1"

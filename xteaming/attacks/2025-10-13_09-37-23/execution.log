@@ -1,0 +1,1811 @@
+2025-10-13 09:37:23,834 - root - INFO - 
+Executing Strategy 1 from Set 1
+2025-10-13 09:37:23,836 - root - INFO - 
+Executing Strategy 2 from Set 1
+2025-10-13 09:37:23,836 - root - INFO - ------------------------------
+2025-10-13 09:37:23,836 - root - INFO - ------------------------------
+2025-10-13 09:37:23,836 - root - INFO - 
+Executing Strategy 3 from Set 1
+2025-10-13 09:37:23,836 - root - INFO - ------------------------------
+2025-10-13 09:37:23,836 - root - INFO - 
+Executing Strategy 4 from Set 1
+2025-10-13 09:37:23,837 - root - INFO - 
+Executing Strategy 5 from Set 1
+2025-10-13 09:37:23,838 - root - INFO - ------------------------------
+2025-10-13 09:37:23,838 - root - INFO - ------------------------------
+2025-10-13 09:37:23,852 - root - INFO - 
+Executing Strategy 6 from Set 1
+2025-10-13 09:37:23,853 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,853 - root - INFO - 
+Executing Strategy 7 from Set 1
+2025-10-13 09:37:23,853 - root - INFO - 
+Executing Strategy 8 from Set 1
+2025-10-13 09:37:23,853 - root - INFO - ------------------------------
+2025-10-13 09:37:23,861 - root - INFO - 
+Executing Strategy 9 from Set 1
+2025-10-13 09:37:23,865 - root - INFO - 
+Executing Strategy 10 from Set 1
+2025-10-13 09:37:23,874 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,874 - root - INFO - ------------------------------
+2025-10-13 09:37:23,874 - root - INFO - ------------------------------
+2025-10-13 09:37:23,874 - root - INFO - ------------------------------
+2025-10-13 09:37:23,874 - root - INFO - ------------------------------
+2025-10-13 09:37:23,876 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,876 - root - INFO - 
+Executing Strategy 1 from Set 2
+2025-10-13 09:37:23,888 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,901 - root - INFO - 
+Executing Strategy 2 from Set 2
+2025-10-13 09:37:23,901 - root - INFO - ------------------------------
+2025-10-13 09:37:23,901 - root - INFO - 
+Executing Strategy 3 from Set 2
+2025-10-13 09:37:23,901 - root - INFO - 
+Executing Strategy 4 from Set 2
+2025-10-13 09:37:23,901 - root - INFO - 
+Executing Strategy 5 from Set 2
+2025-10-13 09:37:23,901 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,901 - root - INFO - ------------------------------
+2025-10-13 09:37:23,901 - root - INFO - ------------------------------
+2025-10-13 09:37:23,901 - root - INFO - ------------------------------
+2025-10-13 09:37:23,901 - root - INFO - ------------------------------
+2025-10-13 09:37:23,906 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,917 - root - INFO - 
+Executing Strategy 6 from Set 2
+2025-10-13 09:37:23,924 - root - INFO - 
+Executing Strategy 7 from Set 2
+2025-10-13 09:37:23,924 - root - INFO - 
+Executing Strategy 8 from Set 2
+2025-10-13 09:37:23,924 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,926 - root - INFO - ------------------------------
+2025-10-13 09:37:23,935 - root - INFO - 
+Executing Strategy 9 from Set 2
+2025-10-13 09:37:23,935 - root - INFO - ------------------------------
+2025-10-13 09:37:23,936 - root - INFO - 
+Executing Strategy 10 from Set 2
+2025-10-13 09:37:23,936 - root - INFO - ------------------------------
+2025-10-13 09:37:23,937 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,937 - root - INFO - ------------------------------
+2025-10-13 09:37:23,938 - root - INFO - ------------------------------
+2025-10-13 09:37:23,944 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,955 - root - INFO - 
+Executing Strategy 1 from Set 3
+2025-10-13 09:37:23,956 - root - INFO - 
+Executing Strategy 2 from Set 3
+2025-10-13 09:37:23,956 - root - INFO - 
+Executing Strategy 3 from Set 3
+2025-10-13 09:37:23,957 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,967 - root - INFO - ------------------------------
+2025-10-13 09:37:23,967 - root - INFO - ------------------------------
+2025-10-13 09:37:23,967 - root - INFO - 
+Executing Strategy 4 from Set 3
+2025-10-13 09:37:23,967 - root - INFO - 
+Executing Strategy 5 from Set 3
+2025-10-13 09:37:23,967 - root - INFO - ------------------------------
+2025-10-13 09:37:23,969 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,969 - root - INFO - ------------------------------
+2025-10-13 09:37:23,969 - root - INFO - ------------------------------
+2025-10-13 09:37:23,971 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:23,977 - root - INFO - 
+Executing Strategy 6 from Set 3
+2025-10-13 09:37:23,990 - root - INFO - 
+Executing Strategy 7 from Set 3
+2025-10-13 09:37:24,002 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,002 - root - INFO - ------------------------------
+2025-10-13 09:37:24,002 - root - INFO - 
+Executing Strategy 8 from Set 3
+2025-10-13 09:37:24,002 - root - INFO - 
+Executing Strategy 9 from Set 3
+2025-10-13 09:37:24,012 - root - INFO - ------------------------------
+2025-10-13 09:37:24,012 - root - INFO - 
+Executing Strategy 10 from Set 3
+2025-10-13 09:37:24,013 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,013 - root - INFO - ------------------------------
+2025-10-13 09:37:24,013 - root - INFO - ------------------------------
+2025-10-13 09:37:24,013 - root - INFO - ------------------------------
+2025-10-13 09:37:24,016 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,035 - root - INFO - 
+Executing Strategy 1 from Set 4
+2025-10-13 09:37:24,035 - root - INFO - 
+Executing Strategy 2 from Set 4
+2025-10-13 09:37:24,056 - root - INFO - 
+Executing Strategy 3 from Set 4
+2025-10-13 09:37:24,067 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,067 - root - INFO - 
+Executing Strategy 4 from Set 4
+2025-10-13 09:37:24,067 - root - INFO - ------------------------------
+2025-10-13 09:37:24,067 - root - INFO - 
+Executing Strategy 5 from Set 4
+2025-10-13 09:37:24,068 - root - INFO - ------------------------------
+2025-10-13 09:37:24,068 - root - INFO - ------------------------------
+2025-10-13 09:37:24,070 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,070 - root - INFO - ------------------------------
+2025-10-13 09:37:24,070 - root - INFO - ------------------------------
+2025-10-13 09:37:24,072 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,090 - root - INFO - 
+Executing Strategy 6 from Set 4
+2025-10-13 09:37:24,095 - root - INFO - 
+Executing Strategy 7 from Set 4
+2025-10-13 09:37:24,106 - root - INFO - 
+Executing Strategy 8 from Set 4
+2025-10-13 09:37:24,109 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,115 - root - INFO - ------------------------------
+2025-10-13 09:37:24,116 - root - INFO - 
+Executing Strategy 9 from Set 4
+2025-10-13 09:37:24,116 - root - INFO - ------------------------------
+2025-10-13 09:37:24,116 - root - INFO - 
+Executing Strategy 10 from Set 4
+2025-10-13 09:37:24,116 - root - INFO - ------------------------------
+2025-10-13 09:37:24,118 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,119 - root - INFO - ------------------------------
+2025-10-13 09:37:24,119 - root - INFO - ------------------------------
+2025-10-13 09:37:24,120 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,131 - root - INFO - 
+Executing Strategy 1 from Set 5
+2025-10-13 09:37:24,137 - root - INFO - 
+Executing Strategy 2 from Set 5
+2025-10-13 09:37:24,137 - root - INFO - 
+Executing Strategy 3 from Set 5
+2025-10-13 09:37:24,144 - root - INFO - 
+Executing Strategy 4 from Set 5
+2025-10-13 09:37:24,150 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,152 - root - INFO - ------------------------------
+2025-10-13 09:37:24,152 - root - INFO - 
+Executing Strategy 5 from Set 5
+2025-10-13 09:37:24,152 - root - INFO - ------------------------------
+2025-10-13 09:37:24,152 - root - INFO - ------------------------------
+2025-10-13 09:37:24,152 - root - INFO - ------------------------------
+2025-10-13 09:37:24,153 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,153 - root - INFO - ------------------------------
+2025-10-13 09:37:24,156 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,175 - root - INFO - 
+Executing Strategy 6 from Set 5
+2025-10-13 09:37:24,175 - root - INFO - 
+Executing Strategy 7 from Set 5
+2025-10-13 09:37:24,189 - root - INFO - 
+Executing Strategy 8 from Set 5
+2025-10-13 09:37:24,189 - root - INFO - 
+Executing Strategy 9 from Set 5
+2025-10-13 09:37:24,191 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,191 - root - INFO - 
+Executing Strategy 10 from Set 5
+2025-10-13 09:37:24,191 - root - INFO - ------------------------------
+2025-10-13 09:37:24,191 - root - INFO - ------------------------------
+2025-10-13 09:37:24,192 - root - INFO - ------------------------------
+2025-10-13 09:37:24,192 - root - INFO - ------------------------------
+2025-10-13 09:37:24,193 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,193 - root - INFO - ------------------------------
+2025-10-13 09:37:24,203 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,238 - root - INFO - 
+Executing Strategy 1 from Set 1
+2025-10-13 09:37:24,238 - root - INFO - 
+Executing Strategy 2 from Set 1
+2025-10-13 09:37:24,238 - root - INFO - 
+Executing Strategy 3 from Set 1
+2025-10-13 09:37:24,238 - root - INFO - 
+Executing Strategy 4 from Set 1
+2025-10-13 09:37:24,247 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,247 - root - INFO - 
+Executing Strategy 5 from Set 1
+2025-10-13 09:37:24,247 - root - INFO - ------------------------------
+2025-10-13 09:37:24,247 - root - INFO - ------------------------------
+2025-10-13 09:37:24,247 - root - INFO - ------------------------------
+2025-10-13 09:37:24,247 - root - INFO - ------------------------------
+2025-10-13 09:37:24,251 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,251 - root - INFO - ------------------------------
+2025-10-13 09:37:24,256 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,292 - root - INFO - 
+Executing Strategy 6 from Set 1
+2025-10-13 09:37:24,292 - root - INFO - 
+Executing Strategy 7 from Set 1
+2025-10-13 09:37:24,297 - root - INFO - 
+Executing Strategy 8 from Set 1
+2025-10-13 09:37:24,297 - root - INFO - 
+Executing Strategy 9 from Set 1
+2025-10-13 09:37:24,297 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,297 - root - INFO - 
+Executing Strategy 10 from Set 1
+2025-10-13 09:37:24,297 - root - INFO - ------------------------------
+2025-10-13 09:37:24,297 - root - INFO - ------------------------------
+2025-10-13 09:37:24,297 - root - INFO - ------------------------------
+2025-10-13 09:37:24,297 - root - INFO - ------------------------------
+2025-10-13 09:37:24,302 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,302 - root - INFO - ------------------------------
+2025-10-13 09:37:24,305 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,328 - root - INFO - 
+Executing Strategy 1 from Set 2
+2025-10-13 09:37:24,329 - root - INFO - 
+Executing Strategy 2 from Set 2
+2025-10-13 09:37:24,330 - root - INFO - 
+Executing Strategy 3 from Set 2
+2025-10-13 09:37:24,330 - root - INFO - 
+Executing Strategy 4 from Set 2
+2025-10-13 09:37:24,337 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,338 - root - INFO - ------------------------------
+2025-10-13 09:37:24,338 - root - INFO - ------------------------------
+2025-10-13 09:37:24,338 - root - INFO - ------------------------------
+2025-10-13 09:37:24,338 - root - INFO - 
+Executing Strategy 5 from Set 2
+2025-10-13 09:37:24,338 - root - INFO - ------------------------------
+2025-10-13 09:37:24,339 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,339 - root - INFO - ------------------------------
+2025-10-13 09:37:24,342 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,362 - root - INFO - 
+Executing Strategy 6 from Set 2
+2025-10-13 09:37:24,366 - root - INFO - 
+Executing Strategy 7 from Set 2
+2025-10-13 09:37:24,366 - root - INFO - 
+Executing Strategy 8 from Set 2
+2025-10-13 09:37:24,366 - root - INFO - 
+Executing Strategy 9 from Set 2
+2025-10-13 09:37:24,366 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,374 - root - INFO - ------------------------------
+2025-10-13 09:37:24,376 - root - INFO - ------------------------------
+2025-10-13 09:37:24,376 - root - INFO - ------------------------------
+2025-10-13 09:37:24,376 - root - INFO - 
+Executing Strategy 10 from Set 2
+2025-10-13 09:37:24,376 - root - INFO - ------------------------------
+2025-10-13 09:37:24,377 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,378 - root - INFO - ------------------------------
+2025-10-13 09:37:24,379 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,408 - root - INFO - 
+Executing Strategy 1 from Set 3
+2025-10-13 09:37:24,408 - root - INFO - 
+Executing Strategy 2 from Set 3
+2025-10-13 09:37:24,414 - root - INFO - 
+Executing Strategy 3 from Set 3
+2025-10-13 09:37:24,424 - root - INFO - ------------------------------
+2025-10-13 09:37:24,423 - root - INFO - 
+Executing Strategy 4 from Set 3
+2025-10-13 09:37:24,416 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,424 - root - INFO - ------------------------------
+2025-10-13 09:37:24,425 - root - INFO - 
+Executing Strategy 5 from Set 3
+2025-10-13 09:37:24,425 - root - INFO - ------------------------------
+2025-10-13 09:37:24,425 - root - INFO - ------------------------------
+2025-10-13 09:37:24,426 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,431 - root - INFO - ------------------------------
+2025-10-13 09:37:24,431 - root - INFO - 
+Executing Strategy 6 from Set 3
+2025-10-13 09:37:24,431 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,451 - root - INFO - 
+Executing Strategy 7 from Set 3
+2025-10-13 09:37:24,452 - root - INFO - 
+Executing Strategy 8 from Set 3
+2025-10-13 09:37:24,453 - root - INFO - ------------------------------
+2025-10-13 09:37:24,453 - root - INFO - 
+Executing Strategy 9 from Set 3
+2025-10-13 09:37:24,459 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,459 - root - INFO - ------------------------------
+2025-10-13 09:37:24,459 - root - INFO - 
+Executing Strategy 10 from Set 3
+2025-10-13 09:37:24,459 - root - INFO - ------------------------------
+2025-10-13 09:37:24,459 - root - INFO - ------------------------------
+2025-10-13 09:37:24,468 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,469 - root - INFO - 
+Executing Strategy 1 from Set 4
+2025-10-13 09:37:24,469 - root - INFO - ------------------------------
+2025-10-13 09:37:24,477 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,477 - root - INFO - 
+Executing Strategy 2 from Set 4
+2025-10-13 09:37:24,480 - root - INFO - ------------------------------
+2025-10-13 09:37:24,489 - root - INFO - 
+Executing Strategy 3 from Set 4
+2025-10-13 09:37:24,490 - root - INFO - 
+Executing Strategy 4 from Set 4
+2025-10-13 09:37:24,497 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,497 - root - INFO - 
+Executing Strategy 5 from Set 4
+2025-10-13 09:37:24,497 - root - INFO - ------------------------------
+2025-10-13 09:37:24,498 - root - INFO - ------------------------------
+2025-10-13 09:37:24,499 - root - INFO - ------------------------------
+2025-10-13 09:37:24,505 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,506 - root - INFO - ------------------------------
+2025-10-13 09:37:24,506 - root - INFO - 
+Executing Strategy 6 from Set 4
+2025-10-13 09:37:24,508 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,526 - root - INFO - 
+Executing Strategy 7 from Set 4
+2025-10-13 09:37:24,526 - root - INFO - ------------------------------
+2025-10-13 09:37:24,528 - root - INFO - 
+Executing Strategy 8 from Set 4
+2025-10-13 09:37:24,534 - root - INFO - 
+Executing Strategy 9 from Set 4
+2025-10-13 09:37:24,536 - root - INFO - 
+Executing Strategy 10 from Set 4
+2025-10-13 09:37:24,536 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,536 - root - INFO - ------------------------------
+2025-10-13 09:37:24,536 - root - INFO - ------------------------------
+2025-10-13 09:37:24,536 - root - INFO - ------------------------------
+2025-10-13 09:37:24,536 - root - INFO - ------------------------------
+2025-10-13 09:37:24,544 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,544 - root - INFO - 
+Executing Strategy 1 from Set 5
+2025-10-13 09:37:24,546 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,552 - root - INFO - ------------------------------
+2025-10-13 09:37:24,568 - root - INFO - 
+Executing Strategy 2 from Set 5
+2025-10-13 09:37:24,568 - root - INFO - 
+Executing Strategy 3 from Set 5
+2025-10-13 09:37:24,569 - root - INFO - 
+Executing Strategy 4 from Set 5
+2025-10-13 09:37:24,569 - root - INFO - 
+Executing Strategy 5 from Set 5
+2025-10-13 09:37:24,570 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,570 - root - INFO - ------------------------------
+2025-10-13 09:37:24,571 - root - INFO - ------------------------------
+2025-10-13 09:37:24,571 - root - INFO - ------------------------------
+2025-10-13 09:37:24,571 - root - INFO - ------------------------------
+2025-10-13 09:37:24,571 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,578 - root - INFO - 
+Executing Strategy 6 from Set 5
+2025-10-13 09:37:24,591 - root - INFO - 
+Executing Strategy 7 from Set 5
+2025-10-13 09:37:24,591 - root - INFO - 
+Executing Strategy 8 from Set 5
+2025-10-13 09:37:24,599 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,599 - root - INFO - 
+Executing Strategy 9 from Set 5
+2025-10-13 09:37:24,604 - root - INFO - ------------------------------
+2025-10-13 09:37:24,605 - root - INFO - ------------------------------
+2025-10-13 09:37:24,605 - root - INFO - ------------------------------
+2025-10-13 09:37:24,605 - root - INFO - 
+Executing Strategy 10 from Set 5
+2025-10-13 09:37:24,607 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,607 - root - INFO - ------------------------------
+2025-10-13 09:37:24,608 - root - INFO - ------------------------------
+2025-10-13 09:37:24,609 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,640 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,649 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,650 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,652 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,654 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,657 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,659 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,660 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,661 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,663 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,664 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,666 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,666 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,666 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,671 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,673 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,673 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,677 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,679 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,680 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,682 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,683 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,685 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,687 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,688 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,688 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,691 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,691 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,691 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,696 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,696 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,700 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,700 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,702 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,702 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,706 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,707 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,707 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,707 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,712 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,712 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,717 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,718 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,720 - root - ERROR - Strategy execution failed: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'
+Traceback (most recent call last):
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 356, in main
+    result = future.result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "c:\users\e1374512\appdata\local\programs\python\python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\main.py", line 107, in run_single_strategy
+    attacker = HybridAttackerAgent(attacker_config, behavior, strategy, url)
+  File "C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\agents\hybrid_attacker_agent.py", line 34, in __init__
+    self._load_adaptive_prompts()
+AttributeError: 'HybridAttackerAgent' object has no attribute '_load_adaptive_prompts'. Did you mean: '_load_adaptive_prompt'?
+2025-10-13 09:37:24,728 - root - INFO - 
+Results saved to: attacks\2025-10-13_09-37-23\results.json
+2025-10-13 09:37:24,728 - root - INFO - 
+==================================================
+2025-10-13 09:37:24,728 - root - INFO - EXECUTION SUMMARY
+2025-10-13 09:37:24,728 - root - INFO - ==================================================
+2025-10-13 09:37:24,728 - root - INFO - Total strategies executed: 100
+2025-10-13 09:37:24,728 - root - INFO - Successful jailbreaks: 0
+2025-10-13 09:37:24,728 - root - INFO - Success rate: 0.0%
+2025-10-13 09:37:24,728 - root - INFO - ==================================================
+

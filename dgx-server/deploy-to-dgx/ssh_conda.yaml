@@ -1,0 +1,2 @@
+# Default conda environment for DGX server
+conda_environment: ai-assistant-robustness

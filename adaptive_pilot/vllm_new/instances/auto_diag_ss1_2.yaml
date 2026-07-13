@@ -1,0 +1,18 @@
+# Autonomous diagnostic SS=1 slot 2 — port 8096, GPU 5
+# Used by experiments/experiment5_autonomous_diagnostic (D3 rebuttal hardening)
+model:
+  path: "/home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/granite-3.1-8b-instruct"
+  name: "granite-3.1-8b-instruct"
+server:
+  host: 0.0.0.0
+  port: 8096
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: max
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: granite
+  enforce_eager: false
+  gpu_ids: "5"
+  max_model_len: 32768

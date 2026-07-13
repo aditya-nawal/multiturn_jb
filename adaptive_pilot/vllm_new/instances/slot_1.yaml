@@ -1,0 +1,19 @@
+# GPU slot 1 — port 8082, DGX-2 GPU 6.  Reserved for Qwen2.5-14B in the
+# rebuttal incontext_formatted run.
+# model.path and model.name are overwritten at runtime by VLLMServerManager.update_config().
+model:
+  path: "/home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Qwen2.5-14B-Instruct"
+  name: "qwen2.5:14b-instruct-fp16"
+server:
+  host: 0.0.0.0
+  port: 8082
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: max
+  tensor_parallel_size: 1
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
+  enforce_eager: false
+  gpu_ids: "6"
+  max_model_len: 32768

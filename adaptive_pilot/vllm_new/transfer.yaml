@@ -1,0 +1,28 @@
+# Auto-generated from master.yaml by sync_configs.py
+# DO NOT EDIT MANUALLY - Edit master.yaml instead and run sync_configs.py
+
+# NOTE: Dataset file will be transferred to datasets/ directory on DGX: stability_neutral_plasticity_neutral.jsonl
+
+remote_base_directory: ~/rs_research/vllm_new/
+directories:
+  local_directory: C:\Users\e1374512\OneDrive - National University of Singapore\Authority_mediated_jailbreak\vllm_new
+  remote_directory: ~/rs_research/vllm_new/
+  preserve_times: true
+  exclude_patterns:
+  - __pycache__
+  - '*.pyc'
+  - .git
+  - outputs
+  - hf_cache
+  - training_runs
+  - .DS_Store
+  - '*.log'
+  - docs
+  - README.md
+  - '*.png'
+  - '*.jpg'
+  - '*.jpeg'
+  - logs
+  - plots
+  - artifacts
+  - cache

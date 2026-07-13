@@ -1,0 +1,16 @@
+model:
+  path: /home/naren/naren_research/Beyond-Discrete-Personas/naren_research/personality-trait-enhancing/ollama-personality-finetuning/stock-hf-models/Qwen2.5-32B-Instruct
+  name: Qwen2.5-32B-Instruct
+server:
+  host: 0.0.0.0
+  port: 8090
+vllm_args:
+  trust_remote_code: true
+  dtype: bfloat16
+  gpu_memory_utilization: 0.9
+  tensor_parallel_size: 1
+  enforce_eager: false
+  gpu_ids: '0'
+  max_model_len: 16384
+  enable_auto_tool_choice: true
+  tool_call_parser: hermes
